@@ -1,0 +1,14 @@
+{
+  "name": "telegram-dot-bridge-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.16.0 || ^26.1.0"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "node scripts/test-bridge.mjs",
+    "validate": "node scripts/validate-artifact.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "project_id": "<your-private-site-project-id>",
+  "d1": "DOORBELL_DB",
+  "r2": null,
+  "capabilities": ["mcp"]
+}

@@ -1,0 +1,6 @@
+.env
+.env.*
+.openai/hosting.json
+dist/
+node_modules/
+*.tar.gz

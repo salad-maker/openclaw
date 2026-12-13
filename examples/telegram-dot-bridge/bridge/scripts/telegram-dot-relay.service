@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Dot relay
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/telegram-dot-relay/relay.env
+ExecStart=/usr/bin/node %h/.local/libexec/telegram-dot-relay.mjs
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=10s
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
